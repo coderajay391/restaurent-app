@@ -3,6 +3,10 @@
 A modern, responsive restaurant website for **The Night** — a premium fine dining and lounge experience. Built with a sleek dark theme, elegant gold accents, and smooth animations to create an immersive digital presence.
 
 ![Restaurant Preview](assets/restaurent1.png)
+![Restaurant Preview](assets/restaurent2.png)
+![Restaurant Preview](assets/restaurent3.png)
+![Restaurant Preview](assets/restaurent4.png)
+![Restaurant Preview](assets/restaurent5.png)
 
 ---
 
